@@ -958,6 +958,8 @@ const AMANI_I18N = {
     'founder.birth_p1': "In June 2023, Binti brought this vision to life by founding Amani Kids Inc. The name reflects the essential heart of its mission: 'Amani' means Peace in Swahili.",
     'founder.birth_p2': "Her founding premise was simple yet transformative: when you eliminate the fear of the unknown and bridge the cultural divide, immigrant and refugee children and their parents can finally exhale, heal, and begin to flourish.",
     'founder.birth_p3': "Amani Kids Inc. was established as a grassroots nonprofit organization in Charlotte, dedicated to supporting African newcomer youth and families through educational guidance, cultural belonging, and essential resource navigation.",
+    'founder.birth_img_caption': "Amani Kids' First Event: Bisakana Day — July 2023",
+    'founder.birth_img_alt': "Amani Kids community gathered for the first Bisakana Day celebration in July 2023",
 
     'founder.quote_text': "I was once someone who needed a bridge. Today, through Amani Kids, I am committed to building bridges for others.",
     'founder.quote_author': "— Binti Muzuri Amisi, Founder & Executive Director",
@@ -982,7 +984,9 @@ const AMANI_I18N = {
     'founder.cta_volunteer_btn': "Volunteer as a Youth Mentor",
     'founder.footer_tax': "Grassroots Nonprofit Organization",
     'founder.footer_rights': "All rights reserved. Nonprofit Organization.",
-    'about.founder_read_full_story': "Read Binti's Full Journey"
+    'about.founder_read_full_story': "Read Binti's Full Journey",
+    'about.first_event_caption': "Amani Kids' First Event: Bisakana Day — July 2023",
+    'about.first_event_alt': "Amani Kids community gathered for the first Bisakana Day celebration in July 2023"
   },
 
   fr: {
@@ -1937,6 +1941,8 @@ const AMANI_I18N = {
     'founder.birth_p1': "En juin 2023, Binti a concrétisé cette vision en fondant Amani Kids Inc. Le nom lui-même porte le cœur de sa mission : « Amani » signifie Paix en swahili.",
     'founder.birth_p2': "Sa conviction fondatrice est simple et transformatrice : lorsque vous dissipez la peur de l’inconnu et comblez le fossé culturel, les enfants et parents réfugiés et immigrés peuvent enfin respirer, guérir et commencer à s’épanouir.",
     'founder.birth_p3': "Amani Kids Inc. a été établi en tant qu'organisation communautaire à but non lucratif à Charlotte, dédiée à soutenir la jeunesse et les familles africaines nouvellement arrivées par l’accompagnement éducatif, l’appartenance culturelle et l’accès aux ressources essentielles.",
+    'founder.birth_img_caption': "Premier Événement d'Amani Kids : Bisakana Day — Juillet 2023",
+    'founder.birth_img_alt': "La communauté Amani Kids réunie pour la première célébration de Bisakana Day en juillet 2023",
 
     'founder.quote_text': "J'ai été autrefois une personne qui avait besoin d'un pont. Aujourd'hui, à travers Amani Kids, je m'engage à bâtir des ponts pour les autres.",
     'founder.quote_author': "— Binti Muzuri Amisi, Fondatrice & Directrice Exécutive",
@@ -1961,7 +1967,9 @@ const AMANI_I18N = {
     'founder.cta_volunteer_btn': "Devenir Mentor Bénévole",
     'founder.footer_tax': "Organisation communautaire à but non lucratif",
     'founder.footer_rights': "Tous droits réservés. Organisation à but non lucratif.",
-    'about.founder_read_full_story': "Découvrir le parcours complet de Binti"
+    'about.founder_read_full_story': "Découvrir le parcours complet de Binti",
+    'about.first_event_caption': "Premier Événement d'Amani Kids : Bisakana Day — Juillet 2023",
+    'about.first_event_alt': "La communauté Amani Kids réunie pour la première célébration de Bisakana Day en juillet 2023"
   }
 };
 

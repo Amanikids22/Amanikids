@@ -5778,3 +5778,71 @@ textarea.form-control {
     font-size: 0.8125rem;
   }
 }
+
+/* ==========================================================================
+   FIRST COMMUNITY EVENT MILESTONE (BISAKANA DAY — JULY 2023)
+   ========================================================================== */
+.first-event-milestone-wrapper {
+  margin-top: clamp(3rem, 5vw, 4.5rem);
+  width: 100%;
+}
+
+.first-event-card {
+  margin: 0 auto;
+  max-width: 980px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.first-event-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-xl);
+}
+
+.first-event-media-wrap {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  background: #142820;
+}
+
+.first-event-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 1024 / 683;
+}
+
+.first-event-caption {
+  padding: 1.15rem 1.75rem;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.first-event-caption-text {
+  font-family: var(--font-primary);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  letter-spacing: -0.01em;
+  margin: 0;
+  line-height: 1.45;
+}
+
+@media (max-width: 640px) {
+  .first-event-caption {
+    padding: 1rem 1.25rem;
+  }
+  .first-event-caption-text {
+    font-size: 0.875rem;
+  }
+}
+

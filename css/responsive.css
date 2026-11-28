@@ -934,4 +934,353 @@ html, body {
   }
 }
 
+/* ==========================================================================
+   WEBSITE-WIDE RESPONSIVE SPACING & VERTICAL RHYTHM OPTIMIZATION
+   Eliminates excessive empty spaces, balances vertical margins and paddings,
+   and ensures consistent, comfortable visual flow across all pages on mobile.
+   ========================================================================== */
+
+/* 1. Medium Tablets & Small Laptops (≤ 768px) */
+@media (max-width: 768px) {
+  .section-padding {
+    padding-top: clamp(2.5rem, 5.5vw, 3.25rem) !important;
+    padding-bottom: clamp(2.5rem, 5.5vw, 3.25rem) !important;
+  }
+
+  .section-padding-lg {
+    padding-top: clamp(3rem, 6.5vw, 3.75rem) !important;
+    padding-bottom: clamp(3rem, 6.5vw, 3.75rem) !important;
+  }
+
+  .page-hero {
+    padding-bottom: 2rem !important;
+  }
+
+  .section-header {
+    margin-bottom: 2rem !important;
+  }
+
+  .section-title {
+    margin-bottom: 0.75rem !important;
+  }
+
+  .lead-text {
+    font-size: 1.05rem !important;
+    line-height: 1.6 !important;
+  }
+
+  /* Mission & Vision Section (About Us) */
+  .mission-vision-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  /* Founder Section (About Us) */
+  .founder-grid {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+  }
+
+  .first-event-milestone-wrapper {
+    margin-top: 2rem !important;
+  }
+
+  .first-event-caption {
+    padding: 1rem 1.35rem !important;
+  }
+
+  /* Guiding Ethics Core Values Grid */
+  .values-editorial-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)) !important;
+    gap: 1.25rem !important;
+  }
+
+  /* Team Leadership Section Grid */
+  .team-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) !important;
+    gap: 1.5rem !important;
+  }
+
+  .team-filters-bar {
+    margin-bottom: 2rem !important;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    padding-bottom: 0.35rem !important;
+    gap: 0.5rem !important;
+  }
+
+  .team-filter-btn {
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* Founder Story Deep-Green Quote Banner */
+  .founder-quote-banner {
+    margin: 1.75rem 0 !important;
+    padding: 3.5rem 1.5rem !important;
+  }
+
+  .founder-media-grid {
+    gap: 2rem !important;
+  }
+
+  .founder-media-grid.reverse .founder-editorial-card {
+    order: 1 !important;
+  }
+
+  /* Stories Cards Layout */
+  .impact-story-card {
+    margin-bottom: 2.25rem !important;
+  }
+}
+
+/* 2. Standard Mobile Devices (≤ 480px) */
+@media (max-width: 480px) {
+  .section-padding {
+    padding-top: 2.25rem !important;
+    padding-bottom: 2.25rem !important;
+  }
+
+  .section-padding-lg {
+    padding-top: 2.75rem !important;
+    padding-bottom: 2.75rem !important;
+  }
+
+  .page-hero {
+    padding-bottom: 1.5rem !important;
+  }
+
+  .section-header {
+    margin-bottom: 1.5rem !important;
+  }
+
+  .lead-text {
+    font-size: 0.98rem !important;
+    line-height: 1.55 !important;
+  }
+
+  /* Mission & Vision Card Interior Spacing */
+  .mission-card,
+  .vision-card {
+    padding: 1.65rem 1.25rem !important;
+    border-radius: var(--radius-lg) !important;
+  }
+
+  .mission-vision-grid {
+    gap: 1rem !important;
+  }
+
+  /* Founder Section Compact Rhythm (About Us) */
+  .founder-grid {
+    gap: 1.5rem !important;
+  }
+
+  .founder-portrait-card {
+    max-height: 380px !important;
+    aspect-ratio: 1 / 1.15 !important;
+  }
+
+  .founder-caption {
+    padding: 1.5rem 1.25rem 1rem !important;
+  }
+
+  .founder-content p {
+    margin-bottom: 1rem !important;
+    font-size: 0.95rem !important;
+  }
+
+  .founder-content .lead-text {
+    font-size: 1.05rem !important;
+    margin-bottom: 1rem !important;
+  }
+
+  .founder-content div[style*="margin-top: 2rem"] {
+    margin-top: 1.25rem !important;
+  }
+
+  /* Bisakana Day Milestone Card */
+  .first-event-milestone-wrapper {
+    margin-top: 1.5rem !important;
+  }
+
+  .first-event-card {
+    border-radius: var(--radius-lg) !important;
+  }
+
+  .first-event-caption {
+    padding: 0.85rem 1.15rem !important;
+  }
+
+  .first-event-caption-text {
+    font-size: 0.82rem !important;
+    line-height: 1.4 !important;
+  }
+
+  /* Core Values (Guiding Ethics) */
+  .values-editorial-grid {
+    grid-template-columns: 1fr !important;
+    gap: 0.85rem !important;
+  }
+
+  .value-feature-card {
+    padding: 1.35rem 1.15rem !important;
+    border-radius: var(--radius-md) !important;
+  }
+
+  .value-feature-card h3 {
+    font-size: 1.2rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .value-card-number {
+    margin-bottom: 0.5rem !important;
+    font-size: 0.72rem !important;
+  }
+
+  /* Leadership & Team Cards */
+  .team-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.15rem !important;
+  }
+
+  .team-portrait-wrapper {
+    aspect-ratio: 1 / 0.95 !important;
+  }
+
+  .team-card-body {
+    padding: 1.25rem 1rem !important;
+  }
+
+  .team-member-name {
+    font-size: 1.15rem !important;
+  }
+
+  .team-filters-bar {
+    gap: 0.35rem !important;
+    margin-bottom: 1.5rem !important;
+  }
+
+  .team-filter-btn {
+    padding: 0.35rem 0.65rem !important;
+    font-size: 0.74rem !important;
+  }
+
+  /* Governance & Accountability Section */
+  .container-narrow .lead-text {
+    margin: 0 auto 1.5rem !important;
+  }
+
+  /* Founder Story Page Elements */
+  .founder-quote-banner {
+    margin: 1.25rem 0 !important;
+    padding: 2.75rem 1.15rem !important;
+  }
+
+  .founder-quote-text {
+    font-size: 1.35rem !important;
+    line-height: 1.4 !important;
+  }
+
+  .founder-editorial-card {
+    border-radius: var(--radius-lg) !important;
+  }
+
+  .founder-editorial-caption {
+    padding: 0.85rem 1.15rem !important;
+    font-size: 0.82rem !important;
+  }
+
+  .founder-text-narrative p {
+    font-size: 0.95rem !important;
+    line-height: 1.65 !important;
+    margin-bottom: 1.15rem !important;
+  }
+
+  .founder-text-narrative p.lead-text {
+    font-size: 1.08rem !important;
+    line-height: 1.55 !important;
+  }
+
+  /* Stories Page Cards */
+  .impact-story-card {
+    margin-bottom: 1.75rem !important;
+    padding: 1.5rem 1.15rem !important;
+    border-radius: var(--radius-lg) !important;
+  }
+
+  .impact-story-title {
+    font-size: 1.35rem !important;
+    line-height: 1.3 !important;
+  }
+
+  .impact-story-lead {
+    font-size: 0.95rem !important;
+    margin-bottom: 1.25rem !important;
+  }
+
+  .story-media-caption {
+    margin-top: 0.65rem !important;
+    font-size: 0.78rem !important;
+  }
+
+  .story-impact-callout {
+    margin-top: 1.25rem !important;
+    padding: 1.15rem 1rem !important;
+  }
+
+  /* Programs, Events & Blog Cards */
+  .program-card-editorial,
+  .event-card,
+  .blog-card {
+    border-radius: var(--radius-lg) !important;
+  }
+}
+
+/* 3. Small & Ultra-Compact Mobile Screens (≤ 360px, e.g. iPhone SE / 320px) */
+@media (max-width: 360px) {
+  .container {
+    padding-left: 0.875rem !important;
+    padding-right: 0.875rem !important;
+  }
+
+  .section-padding {
+    padding-top: 1.85rem !important;
+    padding-bottom: 1.85rem !important;
+  }
+
+  .page-hero-title {
+    font-size: 1.85rem !important;
+  }
+
+  .section-title {
+    font-size: 1.5rem !important;
+  }
+
+  .mission-card,
+  .vision-card {
+    padding: 1.25rem 0.9rem !important;
+  }
+
+  .first-event-caption {
+    padding: 0.75rem 0.9rem !important;
+  }
+
+  .first-event-caption-text {
+    font-size: 0.76rem !important;
+  }
+
+  .nav-island {
+    padding: 0.3rem 0.45rem !important;
+    gap: 0.3rem !important;
+  }
+
+  .site-logo-img {
+    height: 25px !important;
+    max-width: 95px !important;
+  }
+}
+
+
 

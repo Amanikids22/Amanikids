@@ -5,6 +5,7 @@
   "buildCommand": "echo 'Static build ready'",
   "cleanUrls": true,
   "rewrites": [
+    { "source": "/who-we-are", "destination": "/about.html" },
     { "source": "/donate", "destination": "/donate.html" },
     { "source": "/volunteer", "destination": "/volunteer.html" },
     { "source": "/partnerships", "destination": "/partnerships.html" },
