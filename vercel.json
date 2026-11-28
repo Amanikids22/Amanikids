@@ -5,10 +5,54 @@
   "buildCommand": "echo 'Static build ready'",
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/who-we-are", "destination": "/about.html" },
-    { "source": "/donate", "destination": "/donate.html" },
-    { "source": "/volunteer", "destination": "/volunteer.html" },
-    { "source": "/partnerships", "destination": "/partnerships.html" },
-    { "source": "/get-involved", "destination": "/donate.html" }
+    {
+      "source": "/who-we-are",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/donate",
+      "destination": "/donate.html"
+    },
+    {
+      "source": "/volunteer",
+      "destination": "/volunteer.html"
+    },
+    {
+      "source": "/partnerships",
+      "destination": "/partnerships.html"
+    },
+    {
+      "source": "/get-involved",
+      "destination": "/donate.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/js/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
   ]
 }

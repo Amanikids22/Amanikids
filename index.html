@@ -26,6 +26,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
   <!-- Core Stylesheets -->
+  <link rel="preload" as="image" href="images/amani_community_hero.webp" type="image/webp">
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="/css/responsive.css">
 </head>
@@ -386,9 +387,12 @@
 
           <div class="hero-media-wrapper fade-up">
             <div class="hero-image-card">
-              <img src="images/amani_community_hero.jpg" 
-                   alt="Amani Kids community members, children, mentors, and staff gathered together in Charlotte NC" 
-                   width="1024" height="768" loading="eager">
+              <picture>
+                <source type="image/webp" srcset="images/amani_community_hero.webp">
+                <img src="images/amani_community_hero.jpg" 
+                     alt="Amani Kids community members, children, mentors, and staff gathered together in Charlotte NC" 
+                     width="1024" height="768" loading="eager" fetchpriority="high">
+              </picture>
 
               <figcaption class="hero-image-caption">
                 <span class="caption-marker" aria-hidden="true"></span>
@@ -464,9 +468,12 @@
         <div class="challenge-grid">
           
           <div class="challenge-media fade-up">
-            <img src="images/amani_classroom_banner.jpg" 
-                 alt="Amani Kids community — youth, children, and mentors holding the green Amani Kids banner in Charlotte, NC" 
-                 width="1024" height="768" loading="lazy">
+            <picture>
+              <source type="image/webp" srcset="images/amani_classroom_banner.webp">
+              <img src="images/amani_classroom_banner.jpg" 
+                   alt="Amani Kids community — youth, children, and mentors holding the green Amani Kids banner in Charlotte, NC" 
+                   width="1024" height="768" loading="lazy" decoding="async">
+            </picture>
             <div class="challenge-quote-overlay">
               <p class="challenge-quote-text" data-i18n="challenge.quote">"When a family arrives in a new country, everything is unfamiliar. Having someone who speaks your language and understands your journey changes everything."</p>
             </div>

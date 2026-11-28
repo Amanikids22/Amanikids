@@ -19,11 +19,19 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }, {
       root: null,
-      threshold: 0.12,
-      rootMargin: '0px 0px -40px 0px'
+      threshold: 0.05,
+      rootMargin: '60px 0px 60px 0px'
     });
 
-    fadeElements.forEach(el => fadeObserver.observe(el));
+    fadeElements.forEach(el => {
+      // Elements already visible in or near initial viewport appear immediately
+      const rect = el.getBoundingClientRect();
+      if (rect.top <= (window.innerHeight || document.documentElement.clientHeight) + 60) {
+        el.classList.add('visible');
+      } else {
+        fadeObserver.observe(el);
+      }
+    });
   } else {
     fadeElements.forEach(el => el.classList.add('visible'));
   }

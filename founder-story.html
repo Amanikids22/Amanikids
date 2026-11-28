@@ -26,6 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,600;1,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
+  <link rel="preload" as="image" href="images/team/binti_muzuri_amisi-400w.webp" type="image/webp">
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="/css/responsive.css">
 
@@ -573,9 +574,17 @@
           <!-- Official Portrait Card (Reused from existing asset) -->
           <div class="founder-portrait-wrapper fade-up">
             <div class="founder-portrait-card">
-              <img src="images/team/binti_muzuri_amisi.jpeg" 
-                   alt="Binti Muzuri Amisi, Founder and Executive Director of Amani Kids" 
-                   loading="eager" width="532" height="586">
+              <picture>
+                <source type="image/webp" 
+                        srcset="images/team/binti_muzuri_amisi-400w.webp 400w, images/team/binti_muzuri_amisi-800w.webp 800w" 
+                        sizes="(max-width: 768px) 100vw, 400px">
+                <img src="images/team/binti_muzuri_amisi-400w.jpeg" 
+                     srcset="images/team/binti_muzuri_amisi-400w.jpeg 400w, images/team/binti_muzuri_amisi.jpeg 532w"
+                     sizes="(max-width: 768px) 100vw, 400px"
+                     alt="Binti Muzuri Amisi, Founder and Executive Director of Amani Kids" 
+                     width="400" height="432" 
+                     loading="eager" fetchpriority="high" decoding="sync">
+              </picture>
               <div class="founder-caption">
                 <h4 class="notranslate" translate="no">Binti Muzuri Amisi</h4>
                 <p data-i18n="founder.badge">FOUNDER & EXECUTIVE DIRECTOR</p>
@@ -705,10 +714,13 @@
 
           <!-- First Visual Milestone: Bisakana Day July 2023 -->
           <figure class="founder-editorial-card fade-up" style="margin-top: 2.5rem;">
-            <img src="images/bisakana_day_first_event_july_2023.jpg" 
+            <picture>
+                <source type="image/webp" srcset="images/bisakana_day_first_event_july_2023.webp">
+                <img src="images/bisakana_day_first_event_july_2023.jpg" 
                  alt="Amani Kids community gathered for the first Bisakana Day celebration in July 2023"
                  data-i18n-alt="founder.birth_img_alt"
-                 width="1024" height="683">
+                 width="1024" height="683" loading="lazy" decoding="async">
+              </picture>
             <figcaption class="founder-editorial-caption">
               <span data-i18n="founder.birth_img_caption">
                 Amani Kids' First Event: Bisakana Day — July 2023
